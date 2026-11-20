@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" role="img" aria-labelledby="title desc">
+<title id="title">Leafy houseplant</title>
+<desc id="desc">A simple green houseplant with leaves growing from a terracotta pot.</desc>
+<rect width="420" height="360" rx="24" fill="#F4F1E8"/>
+<path d="M205 250 C175 190 145 145 105 105" fill="none" stroke="#344E41" stroke-width="9" stroke-linecap="round"/>
+<path d="M208 250 C210 180 205 110 225 58" fill="none" stroke="#344E41" stroke-width="9" stroke-linecap="round"/>
+<path d="M210 250 C250 190 285 150 325 125" fill="none" stroke="#344E41" stroke-width="9" stroke-linecap="round"/>
+<path d="M160 190 C90 195 65 150 82 105 C132 103 169 135 160 190Z" fill="#588157"/>
+<path d="M216 150 C160 115 165 62 215 35 C255 78 255 120 216 150Z" fill="#A3B18A"/>
+<path d="M252 200 C260 145 310 115 350 132 C347 185 307 214 252 200Z" fill="#588157"/>
+<path d="M205 252 C150 225 115 242 120 278 C160 298 195 284 205 252Z" fill="#A3B18A"/>
+<path d="M215 250 C255 220 300 232 303 270 C270 295 230 285 215 250Z" fill="#A3B18A"/>
+<path d="M145 260 L275 260 L255 335 L165 335Z" fill="#C77B50"/>
+<ellipse cx="210" cy="260" rx="65" ry="13" fill="#A95F3D"/>
+<path d="M165 286 L255 286" stroke="#DFA17A" stroke-width="5" stroke-linecap="round"/>
+</svg>
